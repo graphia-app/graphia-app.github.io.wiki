@@ -2,7 +2,7 @@
 
   - Install ESXI 6.5.0 a
   - Open web UI
-  - Add license 1N432-0U007-Q8880-0U28M-19DMK
+  - Add license
   - Create VMs (without disks)
   - Enable SSH
   - From shell, clone images from old datastore to new datastore:
